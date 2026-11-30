@@ -1,7 +1,7 @@
 {
- "key": "ca2cc22",
+ "key": "b349f41a",
  "stars": 11,
- "contributions": 657,
+ "contributions": 648,
  "repos": 21,
  "followers": 21,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 2,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
