@@ -1,5 +1,5 @@
 {
- "key": "cfa43c02",
+ "key": "e59fea43",
  "stars": 11,
  "contributions": 667,
  "repos": 23,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
