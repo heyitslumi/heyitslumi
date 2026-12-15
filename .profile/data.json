@@ -1,6 +1,6 @@
 {
- "key": "ce6a2cef",
- "stars": 11,
+ "key": "4ad304e",
+ "stars": 10,
  "contributions": 682,
  "repos": 23,
  "followers": 22,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 13
  },
  "pins": [
@@ -166,7 +170,7 @@
    "url": "https://github.com/heyitslumi/plex-docs",
    "text": "idk",
    "fork": false,
-   "stars": 4,
+   "stars": 3,
    "language": "MDX",
    "topics": []
   },
