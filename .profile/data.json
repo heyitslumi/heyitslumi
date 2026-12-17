@@ -1,5 +1,5 @@
 {
- "key": "c56590ee",
+ "key": "db613f2f",
  "stars": 10,
  "contributions": 682,
  "repos": 23,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
