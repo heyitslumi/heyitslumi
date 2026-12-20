@@ -1,13 +1,13 @@
 {
- "key": "b391736e",
+ "key": "90a71726",
  "stars": 10,
- "contributions": 689,
+ "contributions": 691,
  "repos": 25,
  "followers": 23,
  "languages": [
   [
    "TypeScript",
-   3521356
+   3583373
   ],
   [
    "Rust",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 3,
     "day": 20,
     "today": true
    },
