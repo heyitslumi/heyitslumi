@@ -1,8 +1,8 @@
 {
- "key": "980c9fb2",
+ "key": "b391736e",
  "stars": 10,
- "contributions": 688,
- "repos": 24,
+ "contributions": 689,
+ "repos": 25,
  "followers": 23,
  "languages": [
   [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 20,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 13
  },
  "pins": [
@@ -200,6 +200,15 @@
     "panel",
     "vm"
    ]
+  },
+  {
+   "name": "ticketsbot-self-host-guide",
+   "url": "https://github.com/heyitslumi/ticketsbot-self-host-guide",
+   "text": "A guide to how to self-host the Tickets Discord bot. (Unofficial)",
+   "fork": true,
+   "stars": 0,
+   "language": "PLpgSQL",
+   "topics": []
   },
   {
    "name": "goonlm3",
