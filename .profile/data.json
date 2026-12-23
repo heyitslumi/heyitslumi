@@ -1,8 +1,8 @@
 {
- "key": "bcae755d",
+ "key": "be129cc9",
  "stars": 10,
- "contributions": 693,
- "repos": 25,
+ "contributions": 697,
+ "repos": 27,
  "followers": 23,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   124741
+   125589
   ],
   [
    "Svelte",
@@ -30,8 +30,8 @@
    23923
   ],
   [
-   "MDX",
-   19757
+   "JavaScript",
+   20798
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 5,
     "day": 23,
     "today": true
    },
@@ -212,6 +212,24 @@
     "panel",
     "vm"
    ]
+  },
+  {
+   "name": "vm-deploy-bot",
+   "url": "https://github.com/heyitslumi/vm-deploy-bot",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "deploy-vm",
+   "url": "https://github.com/heyitslumi/deploy-vm",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
   },
   {
    "name": "ticketsbot-self-host-guide",
