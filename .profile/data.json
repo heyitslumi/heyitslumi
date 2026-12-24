@@ -1,13 +1,13 @@
 {
- "key": "d40e4b0a",
+ "key": "681152f3",
  "stars": 10,
- "contributions": 697,
- "repos": 27,
+ "contributions": 698,
+ "repos": 26,
  "followers": 23,
  "languages": [
   [
    "TypeScript",
-   3749699
+   3709298
   ],
   [
    "Rust",
@@ -22,16 +22,16 @@
    116253
   ],
   [
-   "HTML",
-   29191
-  ],
-  [
    "CSS",
    23923
   ],
   [
    "JavaScript",
    20798
+  ],
+  [
+   "MDX",
+   19757
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 24,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 13
  },
  "pins": [
@@ -242,15 +242,6 @@
    "fork": true,
    "stars": 0,
    "language": "PLpgSQL",
-   "topics": []
-  },
-  {
-   "name": "goonlm3",
-   "url": "https://github.com/heyitslumi/goonlm3",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
